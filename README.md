@@ -1,8 +1,11 @@
-# Pronghorn (Alpha)
+# Pronghorn
 
 **Build Software with AI-Powered Precision**
 
 A standards-first, agentic AI platform that transforms unstructured requirements into production-ready code with complete traceability. From idea to deployment, Pronghorn orchestrates multi-agent AI teams to design, build, and ship software autonomously.
+
+An open-source project by the Government of Alberta.
+
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Built with Lovable](https://img.shields.io/badge/Built%20with-Lovable-ff69b4)](https://lovable.dev)
